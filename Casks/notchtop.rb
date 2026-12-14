@@ -19,8 +19,8 @@
 # - `auto_updates true`: dice a Homebrew che è Sparkle a gestire gli update
 #   (brew non prova a "rimpiazzarla" a ogni upgrade).
 cask "notchtop" do
-  version "1.19.0"
-  sha256 "d72cddc16b328f1bc5b7122e2bfc2b83248a8fdb64a0f1543dfbb7b4f19bd672"
+  version "1.20.0"
+  sha256 "0255b9c21d6eee860ba9a2dd57d29e4a02cb3c680f8ec5e50370baddcb887df2"
 
   url "https://github.com/LoganSpace91/NotchTOP-releases/releases/download/v#{version}/NotchTOP-#{version}.dmg",
       verified: "github.com/LoganSpace91/NotchTOP-releases/"
